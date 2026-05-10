@@ -1,5 +1,15 @@
-## Hi there 👋
+Welcome!
+My name is Juan.
+I m here to do stuff that i like and not to help.
+I m learning code only to do things i like or want to actually exist.
 
+Though occassionally i might make crap.
+Deal with that.
+I do!
+
+check my blog_ MillOfJuan.blogspot.com
+Hit me at twitter_ @MillOfJuan
+for collaboration.
 <!--
 **culture-juan/culture-juan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
